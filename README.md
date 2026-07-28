@@ -8,7 +8,7 @@ A modern, responsive calculator built using **HTML, CSS, and JavaScript** with k
 
 ## 🚀 Live Demo
 
-
+https://codeps-18.github.io/modern-calculator/
 ---
 
 ## ✨ Features
